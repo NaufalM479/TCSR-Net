@@ -344,7 +344,6 @@ python presentation.py \
 
 - **eval.py** — Per-difficulty, per-mode evaluation harness with tag-drop sweep
 - **presentation.py** — Qt6 GUI for interactive retrieval demo
-- **arch_viz.py** — Architecture diagram generation (graphviz + matplotlib fallback)
 
 ### Data Files
 
