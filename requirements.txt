@@ -1,0 +1,12 @@
+python-dotenv
+requests
+albumentations
+opencv-python   
+numpy
+pandas
+pillow
+timm
+transformers
+pandas
+matplotlib
+pyqt6
