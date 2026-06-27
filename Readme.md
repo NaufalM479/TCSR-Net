@@ -46,7 +46,7 @@ conda install pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch -c nvi
 # Install additional dependencies
 pip install --break-system-packages \
     transformers timm pillow pyyaml tqdm tensorboard \
-    PyQt6 graphviz
+    PyQt6
 ```
 
 **note**: the model was traied using CUDA 13.X (nightly)
@@ -367,10 +367,6 @@ Increase workers:
 ```bash
 python train.py ... --num-workers 16  # or adjust to CPU cores
 ```
-
-### graphviz "dot" not found (in presentation.py)
-
-Install system graphviz (see Installation → System Dependencies) or use matplotlib fallback.
 
 ### MiniLM not downloading
 
