@@ -280,7 +280,7 @@ python presentation.py \
 <br>
 
 
-## Table 1: Per-Band Results (No Tag Drop, split=val)
+## Table 1: Per-Band Results (No Tag Drop, split=test)
 
 | Band | Mode | (1) ResNet gated | (2) ViT gated | (3) ResNet concat | (4) ResNet gated, no-drop |
 |------|------|:---:|:---:|:---:|:---:|
